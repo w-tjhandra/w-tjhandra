@@ -4,8 +4,14 @@
 
 I design, deploy, troubleshoot, and teach network infrastructure — from MikroTik routing and Linux systems to real-world deployments.
 
-[https://img.shields.io/badge/-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://www.linkedin.com/welly-chandra-mauliate-sitorus)
-[https://img.shields.io/badge/-181717?style=for-the-badge&logo=googlechrome&logoColor=white](https://wellychandra.vercel.app)
+<p>
+  <a href="https://www.linkedin.com/welly-chandra-mauliate-sitorus">
+    <img src="https://img.shields.io/badge/%20-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="28" />
+  </a>
+  <a href="https://wellychandra.vercel.app">
+    <img src="https://img.shields.io/badge/%20-181717?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Web" height="28" />
+  </a>
+</p>
 
 ```text
 ⠀⠀⠀⣶⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣶⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
