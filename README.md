@@ -4,8 +4,8 @@
 
 I design, deploy, troubleshoot, and teach network infrastructure — from MikroTik routing and Linux systems to real-world deployments.
 
-[[https://img.shields.io/badge/-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white]](https://www.linkedin.com/welly-chandra-mauliate-sitorus)
-[[https://img.shields.io/badge/-181717?style=for-the-badge&logo=googlechrome&logoColor=white]](https://wellychandra.vercel.app)
+[https://img.shields.io/badge/-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://www.linkedin.com/welly-chandra-mauliate-sitorus)
+[https://img.shields.io/badge/-181717?style=for-the-badge&logo=googlechrome&logoColor=white](https://wellychandra.vercel.app)
 
 ```text
 ⠀⠀⠀⣶⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣶⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
@@ -16,8 +16,8 @@ I design, deploy, troubleshoot, and teach network infrastructure — from MikroT
 ⠀⠀⠀⣿⠀⠀⠀⠀⠀⠀⠀⠀⢀⣀⢀⣼⣿⢗⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢝⢕⢕⢕⢕⢕⢕⢿⣿⣿⡄⠀⣿⡇⢐⠀⠀⠀⠀⠀⠀⠀⠀⠀   Certs     : MTCNA MTCRE MTCTCE MTCWE
 ⠀⠀⠀⠻⠤⠤⠤⠤⠤⠤⠤⠤⠼⣿⣿⣟⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢵⣵⣵⣷⣿⠿⣿⡅⣗⢕⢕⢕⢕⢕⢿⣾⣷⣾⣿⡇⠐⠀⠀⠀⠀⠀⠀⠀⠀⠀               MTCIPv6E MTCINE MTCSE MTCUME
 ⠀⠀⢀⣤⣤⣤⣤⣤⣤⣤⣀⣀⣠⡿⣿⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⣕⣿⣏⠀⠀⢠⣿⣿⣿⣿⣿⣵⣕⢕⢕⣿⣟⠁⣿⡇⠐⠀⠀⠀⠀⠀⠀⠀⠀⠀   Other     : APNIC IPv6 | BNSP FO & Instr.
-⠀⢰⣿⠋⣉⣭⣭⣍⣉⣉⣉⣉⡻⠝⢟⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⣵⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⣷⣕⢽⣿⣿⠰⣿⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠆   Judge     : LKS IT Network SysAdmin
-⠀⣿⣗⠁⢕⢕⢕⢕⢝⢝⢝⢝⢝⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⣽⣿⣿⡿⣟⣻⣾⢿⣮⣯⣿⣿⣶⣶⣿⣿⣿⡿⠇⠀⣿⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀   Study     : Communication Science (UT)
+⠀⢰⣿⠋⣉⣭⣭⣍⣉⣉⣉⣉⡻⠝⢟⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⣵⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⣷⣕⢽⣿⣿⠰⣿⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠆   Study     : Communication Science (UT)
+⠀⣿⣗⠁⢕⢕⢕⢕⢝⢝⢝⢝⢝⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⣽⣿⣿⡿⣟⣻⣾⢿⣮⣯⣿⣿⣶⣶⣿⣿⣿⡿⠇⠀⣿⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀   
 ⠀⣿⢗⢐⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⣽⣿⣿⣿⣯⢿⣿⣿⣿⣿⣿⣿⣯⣿⣿⡿⣟⣿⠁⠀⠀⣿⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀   -------------------------------------------
 ⢸⣿⢑⢔⢕⢕⠕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⣵⣷⢷⣷⣿⣿⠻⣽⢷⣶⣾⣿⣿⡿⠁⠛⠷⣿⣽⣿⡿⡟⠀⠀⠀⣿⡇⠀⠄⠀⠀⠀⠀⠀⠀⠀⠀   Routing   : BGP, OSPF, IS-IS, MPLS, TE
 ⢸⡿⢔⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢵⣿⣿⣯⢿⡿⠟⠀⠙⠻⠿⠿⠶⠋⠀⠀⡀⠀⠀⠀⣰⢿⠇⠀⠀⠀⣿⡇⠀⠀⠀⠀⠀⠀⢀⠀⢀⠀   Network   : VLAN, VPN, IPv4/IPv6, NGFW
@@ -28,10 +28,10 @@ I design, deploy, troubleshoot, and teach network infrastructure — from MikroT
 ⢸⡇⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⠗⠁⠑⠐⢄⠀⠀⠀⢑⠀⠀⣠⢿⣷⡍⣿⣟⢕⢕⠅⠀⢀⠹⣿⡄⠀⠀⠀⣿⠀⠀⠀⠀⠀⠀⠀⢐⠄⠑⠅   Security  : UFW, iptables, Fail2ban
 ⢸⡇⢑⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⡏⠀⠀⠀⠀⠀⢔⠐⠄⠀⢕⢜⢕⠑⢽⣿⣿⢗⠕⠑⠁⠀⢐⢀⢹⣷⠀⠀⢰⣿⠀⠀⠀⠀⠀⠀⠀⢐⢄⢄⠅   Flow      : Theory -> Lab -> Fix -> Deploy
 ⢸⡇⠀⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⡇⠀⢀⠀⠀⠀⠀⢑⢕⠀⠀⠀⠀⠑⠅⣝⢟⠁⠔⠀⠀⠀⢔⠔⠀⢿⣇⠀⠘⣿⠀⠀⠀⠀⠀⠀⠀⢐⢀⢕⠅   -------------------------------------------
-⢸⡇⠀⢐⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⡇⠀⠀⠑⢄⠀⠀⠀⢕⢅⠅⠀⠀⠀⠀⢕⢑⠔⠀⠀⠀⢠⢵⢁⠄⠸⣿⡀⠀⣿⠀⠀⠀⠀⠀⠀⢀⢤⢴⢕⠅   LinkedIn  : /welly-chandra-mauliate-sitorus
-⢸⡇⠀⠐⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⡇⠀⠀⠀⠀⠑⢄⠀⠰⢕⢅⠀⠀⠀⠀⢕⢐⠀⠀⠀⢀⢕⢝⠔⠀⠀⢿⣧⣼⣿⠀⠀⠀⠀⢀⢔⢕⢝⢝⢕⠅   Web       : wellychandra.vercel.app
+⢸⡇⠀⢐⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⡇⠀⠀⠑⢄⠀⠀⠀⢕⢅⠅⠀⠀⠀⠀⢕⢑⠔⠀⠀⠀⢠⢵⢁⠄⠸⣿⡀⠀⣿⠀⠀⠀⠀⠀⠀⢀⢤⢴⢕⠅   [###] [###] [###] [###] [###] [###]
+⢸⡇⠀⠐⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⡇⠀⠀⠀⠀⠑⢄⠀⠰⢕⢅⠀⠀⠀⠀⢕⢐⠀⠀⠀⢀⢕⢝⠔⠀⠀⢿⣧⣼⣿⠀⠀⠀⠀⢀⢔⢕⢝⢝⢕⠅  
 ⢸⣇⠀⠀⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⠀⠀⠀⠀⠀⠀⢀⢅⢗⢕⢄⠀⠀⠀⠕⢐⠀⠀⠀⢰⢕⢕⠁⠀⠀⠘⣿⣼⣿⠀⠀⠀⢐⢕⢕⢕⢕⢕⢕⠅
-⢸⣗⠀⠀⢀⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⡄⠀⠀⠀⠐⠄⢀⠀⠐⣕⢕⢕⢄⢀⠕⢕⠀⠀⢀⢟⢕⢕⢅⢖⠵⠁⠈⠛⣿⣤⣤⣴⣵⣥⣵⣵⣵⣵⣵⡅   [###] [###] [###] [###] [###] [###]
+⢸⣗⠀⠀⢀⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⢕⡄⠀⠀⠀⠐⠄⢀⠀⠐⣕⢕⢕⢄⢀⠕⢕⠀⠀⢀⢟⢕⢕⢅⢖⠵⠁⠈⠛⣿⣤⣤⣴⣵⣥⣵⣵⣵⣵⣵⡅   
 ⠈⣿⠀⢀⣀⣑⣕⣕⢕⢕⢕⢕⢕⣿⡿⠿⠿⠿⠿⠿⠿⢿⣿⣗⠕⠔⠕⢕⢕⢕⢕⢕⢄⢄⢕⢕⢕⢕⢕⢕⢕⠅⣅⣁⣿⣷⣄⡀⠈⠉⠉⠉⠉⠀⢸⡇
 ⠀⣿⣀⣿⡟⠛⠛⣿⢕⢕⢕⢕⢕⣿⡇⠀⠀⠀⠀⠀⣠⣄⣿⢇⠔⠕⠑⠉⠁⢉⢕⠅⢑⠕⠓⠑⣵⣷⣷⣷⠿⠿⠛⡿⡩⣿⢿⣿⣶⣶⣶⣶⣤⡶⣾⡇
 ⢘⣻⣿⣿⣿⣿⣐⣿⣷⣵⣵⣵⣵⣽⡇⠀⠀⠀⠀⠀⢹⣾⣿⠁⠀⠀⢀⠔⠁⢁⢕⠁⠁⢀⠀⣼⣿⠁⢀⣀⣀⣰⣷⣮⣶⣵⣷⣙⣿⣿⣯⣷⣿⣿⣻⡇
