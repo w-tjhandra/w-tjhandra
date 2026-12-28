@@ -5,7 +5,7 @@
 I design, deploy, troubleshoot, and teach network infrastructure — from MikroTik routing and Linux systems to real-world deployments.
 
 <p>
-  <a href="https://www.linkedin.com/welly-chandra-mauliate-sitorus">
+  <a href="https://www.linkedin.com/welly-chandra-mauliate-sitorus/in">
     <img src="https://api.iconify.design/mdi/linkedin.svg?color=%230A66C2" alt="LinkedIn" width="28" height="28" />
   </a>
   &nbsp;&nbsp;
