@@ -6,10 +6,11 @@ I design, deploy, troubleshoot, and teach network infrastructure — from MikroT
 
 <p>
   <a href="https://www.linkedin.com/welly-chandra-mauliate-sitorus">
-    <img src="https://img.shields.io/badge/%20-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="28" />
+    <img src="https://api.iconify.design/mdi/linkedin.svg?color=%230A66C2" alt="LinkedIn" width="28" height="28" />
   </a>
+  &nbsp;&nbsp;
   <a href="https://wellychandra.vercel.app">
-    <img src="https://img.shields.io/badge/%20-181717?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Web" height="28" />
+    <img src="https://api.iconify.design/mdi/web.svg?color=%23e6edf3" alt="Web" width="28" height="28" />
   </a>
 </p>
 
